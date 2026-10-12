@@ -1,0 +1,21 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset (MVTec AD — download separately, see README)
+data/
+
+# Generated inspection outputs
+ml/results/
+results/
+
+# Env / secrets
+.env*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
